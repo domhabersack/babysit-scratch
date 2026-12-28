@@ -4,6 +4,6 @@ export function countOpen(tasks) {
 
 /** Counts open tasks due before today. */
 export function countOverdue(tasks, today) {
-  var overdue = tasks.filter((t) => !t.done && t.due < today);
+  const overdue = tasks.filter((t) => !t.done && t.due < today);
   return overdue.length;
 }
